@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui;
+}
+
+/* 
+  Tavsiye
+  
+  HTML iskeleti -> desktop'a göre
+  CSS stillendirme -> mobile'e göre
+  başlamak en rahatı
+*/
+
+/* 
+  @media screen 
+  @media only screen 
+
+  eski sistem css ile kullanılıyordu aşağıda kullandığımız ile aynı fakat
+  sürüm farkı vs ya da güncel tarayıcı olmazsa hata verme ihtimali var 
+*/
+
+/* Mobile Start */
+
+h2 {
+  text-align: center;
+  font-size: 24px;
+}
+
+.container {
+  /* max-width: 450px; */
+  height: 400px;
+  background-color: lightcoral;
+}
+
+.tablet-title, .laptop-title, .desktop-title {
+  display: none;
+}
+
+.navbar {
+  display: none;
+}
+
+/* 
+.desktop-title {
+  display: none;
+} */
+
+/* Mobile End */
+
+/* Tablet Start */
+
+@media (width > 450px) {
+  /* aşağıdaki ölçüler 450px'den büyük olduğu zaman çalışır */
+  .container {
+    /* max-width: 850px; */
+    height: 400px;
+    background-color: lightskyblue;
+  }
+
+  .tablet-title {
+    display: block;
+  }
+
+  .mobile-title, .laptop-title, .desktop-title {
+    display: none;
+  }
+  h2 {
+    font-size: 30px;
+  }
+}
+
+/* @media (width >= 450px) {
+  aşağıdaki ölçüler 450px olduğunda çalışır
+  .container {
+    max-width: 850px;
+    height: 400px;
+    background-color: lightskyblue;
+  }
+} */
+
+/* Tablet End */
+
+/* Laptop Start */
+
+/* @media (width > 850px){
+  .container {
+    max-width: 1024px;
+    height: 400px;
+    background-color: lightseagreen;
+  }
+
+  .laptop-title {
+    display: block;
+  }
+
+  .mobile-title, .tablet-title, .desktop-title {
+    display: none;
+  }
+} */
+
+/* Laptop End */
+
+/* Desktop Start */
+@media (width > 1024px){
+  .container {
+    /* max-width: 1440px; */
+    height: 400px;
+    background-color: lightgoldenrodyellow;
+  }
+
+  .desktop-title {
+    display: block;
+  }
+
+  .mobile-title, .tablet-title, .laptop-title {
+    display: none;
+  }
+
+  .navbar {
+    display: flex;
+    gap: 30px;
+
+    li {
+      list-style: none;
+    }
+  }
+
+  .burger-menu {
+    display: none;
+  }
+
+  h2 {
+    font-size: 50px;
+  }
+}
+
+/* Desktop End */
